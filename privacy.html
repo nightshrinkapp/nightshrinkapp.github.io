@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NightShrink privacy policy</title>
+<meta name="description" content="NightShrink works only on your phone: no account, no server, no analytics, no ads.">
+<style>
+  :root { color-scheme: light dark; --fg: #10162f; --muted: #4a5578; --bg: #f5f7ff; --card: #ffffff; --line: #d8def2; --accent: #2f6fe4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg: #eef1ff; --muted: #aab4d6; --bg: #070a18; --card: #111833; --line: #26305a; --accent: #7aa8ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 21px; margin: 36px 0 8px; }
+  p, li { color: var(--fg); }
+  .meta { color: var(--muted); font-size: 15px; margin: 0 0 24px; }
+  .short { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; font-size: 15px; }
+  th, td { text-align: start; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  tr:last-child td { border-bottom: 0; }
+  code { font-size: 14px; }
+  a { color: var(--accent); }
+  footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<h1>NightShrink privacy policy</h1>
+<p class="meta">Effective date: 12 December 2026 · App: NightShrink (<code>com.nightshrink.app</code>) · Developer: Noufel Mouzai · Contact: <a href="mailto:nightshrink.app@gmail.com">nightshrink.app@gmail.com</a></p>
+
+<div class="short">
+<p><strong>In short:</strong> NightShrink works only on your phone. It has no account, no server, no analytics and no ads.
+Your videos and information about them never leave your phone because of NightShrink.</p>
+</div>
+
+<h2>What the app reads</h2>
+<p>To find videos that can be made smaller, NightShrink reads, <strong>on your phone only</strong>:</p>
+<ul>
+  <li>the videos you allow it to see, and their details (size, length, resolution, date, and the location saved in the video, if there is one);</li>
+  <li>the free space on your phone;</li>
+  <li>whether the phone is charging and how warm the battery is, so that it works only while charging and pauses when the phone is hot.</li>
+</ul>
+<p>The location is read only so that the smaller copy keeps the same location as the original. NightShrink does not use your location for anything else.</p>
+
+<h2>What the app writes</h2>
+<ul>
+  <li>A smaller copy of each chosen video, first in the app's own storage.</li>
+  <li>After you approve it on the review screen, <strong>and</strong> after Android's own confirmation dialog, the original video is replaced by its smaller copy. Nothing is replaced without both.</li>
+  <li>A history on your phone: which videos were processed, the sizes before and after, and why some videos were kept as they are. You can see it in the app.</li>
+</ul>
+<p>All of this stays on your phone. Uninstalling the app removes its own storage and history. Videos already replaced stay replaced.</p>
+
+<h2>What the app sends</h2>
+<p>Nothing. NightShrink does not ask Android for internet access. It has no account, no analytics or crash-reporting service, no advertising, and no server of its own.</p>
+<p>Purchases (one-time unlock) are handled by Google Play through the Play Store app. Google Play receives the information it needs for a purchase under
+<a href="https://policies.google.com/privacy">Google's own privacy policy</a>. NightShrink receives only whether the purchase is valid, and remembers on your phone only "unlocked: yes or no".
+NightShrink removes the internet permission that Google's billing library would otherwise add, so the app itself opens no connection.</p>
+<p>If you choose to share your result card, you pick the app to share it with. The card contains a number and a sentence, never a picture from your videos.</p>
+
+<h2>Permissions</h2>
+<table>
+  <thead><tr><th scope="col">Permission</th><th scope="col">Why</th></tr></thead>
+  <tbody>
+    <tr><td>Videos (<code>READ_MEDIA_VIDEO</code>; on Android 12 and older, storage read access)</td><td>To find and shrink your videos. You can give access to only some videos.</td></tr>
+    <tr><td>Location in media (<code>ACCESS_MEDIA_LOCATION</code>)</td><td>To keep the place where a video was filmed in its smaller copy.</td></tr>
+    <tr><td>Notifications</td><td>To show progress at night and the morning summary.</td></tr>
+    <tr><td>Foreground service (media processing; data sync on Android 14 and older)</td><td>To keep working at night with the screen off, with a visible notification.</td></tr>
+    <tr><td>Keep the phone awake (<code>WAKE_LOCK</code>)</td><td>So that the phone does not sleep in the middle of a video.</td></tr>
+    <tr><td>Run at start-up (<code>RECEIVE_BOOT_COMPLETED</code>)</td><td>To finish safely what was interrupted by a restart, and to keep the evening reminder.</td></tr>
+    <tr><td>Exact alarms (<code>SCHEDULE_EXACT_ALARM</code>)</td><td>Only if you allow "Alarms &amp; reminders": to start at night if you turn on automatic start (off by default), and to continue a night paused because charging stopped.</td></tr>
+    <tr><td>Google Play billing (<code>com.android.vending.BILLING</code>)</td><td>To buy the one-time unlock through Google Play.</td></tr>
+  </tbody>
+</table>
+
+<h2>Children</h2>
+<p>NightShrink is not directed at children and collects no personal data from anyone.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at this same address with a new date.</p>
+
+<footer>NightShrink · <a href="mailto:nightshrink.app@gmail.com">nightshrink.app@gmail.com</a></footer>
+</main>
+</body>
+</html>
